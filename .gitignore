@@ -1,0 +1,14 @@
+# Secrets & local environment (NEVER commit .env!)
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+docs/
+# Local vector database & generated artifacts
+data/chroma_db/
+.DS_Store
+ARCHITECTURE.md 
